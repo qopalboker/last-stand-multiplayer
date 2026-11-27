@@ -1,6 +1,6 @@
 name = "last-stand-multiplayer"
 main = "worker.mjs"
-compatibility_date = "2026-11-28"
+compatibility_date = "2026-11-27"
 
 [[durable_objects.bindings]]
 name = "ROOMS"
