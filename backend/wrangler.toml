@@ -17,4 +17,4 @@ database_id = "d1331641-b172-4c23-a8f8-c70497e1f53b"
 
 # Optional. Set this to the exact HTTPS origin hosting the Mini App.
 [vars]
-APP_ORIGIN = ""
+APP_ORIGIN = "https://last-stand-miniapp.pages.dev"
