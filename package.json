@@ -1,0 +1,14 @@
+{
+  "name": "last-stand-multiplayer-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create last-stand-rooms",
+    "db:apply": "wrangler d1 execute last-stand-rooms --remote --file=./schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
